@@ -293,24 +293,6 @@ import smtplib
 - **Tests unitaires** : Validation automatique du code
 - **Configuration YAML** : Paramètres plus flexibles
 
-## 📝 Licence
-
-Ce projet est sous licence MIT. Vous êtes libre de l'utiliser et le modifier selon vos besoins.
-
-## 🤝 Contribution
-
-Les contributions sont les bienvenues ! N'hésitez pas à :
-- Signaler des bugs
-- Proposer des améliorations
-- Soumettre des pull requests
-
-## 📞 Support
-
-Pour toute question ou problème :
-1. Vérifiez d'abord la section dépannage
-2. Consultez la documentation des APIs Trello et Groq
-3. Créez une issue sur le repository
-
 ---
 
 **Bon analyse de vos boards Trello ! 🎉**
